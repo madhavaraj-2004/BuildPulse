@@ -1,0 +1,279 @@
+.labor-view {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  width: 100%;
+}
+
+.labor-loading, .labor-error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 60vh;
+  gap: var(--space-4);
+  color: var(--color-text-secondary);
+}
+
+.labor-summary-header {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
+}
+
+.labor-metric-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.labor-metric-card span {
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+}
+
+.labor-metric-card .metric-subtext {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  margin-top: 4px;
+  text-transform: none;
+}
+
+.labor-layout-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: var(--space-4);
+  align-items: start;
+}
+
+.labor-left-column {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+/* Heatmap styles */
+.heatmap-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.heatmap-grid {
+  display: grid;
+  grid-template-columns: repeat(14, 1fr);
+  gap: var(--space-1);
+  margin-top: var(--space-3);
+  background-color: var(--color-surface-2);
+  padding: var(--space-3);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+}
+
+.heatmap-block {
+  aspect-ratio: 1;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: transform 0.1s ease;
+}
+
+.heatmap-block:hover {
+  transform: scale(1.2);
+  z-index: 10;
+  box-shadow: 0 0 4px rgba(255,255,255,0.2);
+}
+
+.heatmap-legend {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+}
+
+.legend-blocks {
+  display: flex;
+  gap: 2px;
+}
+
+.legend-block {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}
+
+/* Attendance Table Form */
+.attendance-form-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.attendance-form {
+  margin-top: var(--space-3);
+}
+
+.attendance-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: var(--space-4);
+}
+
+.attendance-table th, .attendance-table td {
+  padding: var(--space-2) var(--space-3);
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.attendance-table th {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+
+.team-name-cell {
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.table-input {
+  width: 80px;
+}
+
+.submit-att-btn {
+  width: 100%;
+}
+
+/* Leaderboards */
+.labor-right-column {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.labor-alerts-card {
+  border-left: 4px solid var(--color-danger);
+}
+
+.alerts-feed {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+
+.labor-alert-strip {
+  display: flex;
+  gap: var(--space-2);
+  background-color: var(--color-surface-2);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+}
+
+.alert-bullet {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--color-danger);
+  margin-top: 6px;
+}
+
+.alert-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.alert-meta strong {
+  font-size: 0.85rem;
+  color: var(--color-text-primary);
+}
+
+.alert-meta span {
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+}
+
+.alert-reason {
+  font-size: 0.75rem;
+  color: var(--color-danger);
+  font-weight: 600;
+}
+
+/* Leaderboard Feed */
+.leaderboard-feed {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-top: var(--space-3);
+}
+
+.leaderboard-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.leaderboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.leaderboard-rank {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  width: 24px;
+}
+
+.leaderboard-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.leaderboard-info .team-name {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--color-text-primary);
+}
+
+.leaderboard-info .team-sup {
+  font-size: 0.7rem;
+  color: var(--color-text-secondary);
+}
+
+.team-score {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.leaderboard-bar-track {
+  background-color: var(--color-surface-2);
+  height: 6px;
+  border-radius: 3px;
+  overflow: hidden;
+  width: 100%;
+}
+
+.leaderboard-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.4s ease;
+}
+
+.leaderboard-footer {
+  font-size: 0.7rem;
+  color: var(--color-text-muted);
+  text-align: right;
+}
+
+@media (max-width: 900px) {
+  .labor-summary-header, .labor-layout-grid {
+    grid-template-columns: 1fr;
+  }
+}

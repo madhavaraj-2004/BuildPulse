@@ -1,0 +1,171 @@
+.budget-view {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  width: 100%;
+}
+
+.budget-loading, .budget-error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 60vh;
+  gap: var(--space-4);
+  color: var(--color-text-secondary);
+}
+
+.budget-alert-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-4) var(--space-5);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  margin-bottom: var(--space-4);
+}
+
+.budget-banner--success {
+  background: linear-gradient(90deg, rgba(63, 185, 80, 0.1) 0%, transparent 100%);
+  border-color: rgba(63, 185, 80, 0.3);
+}
+
+.budget-banner--warning {
+  background: linear-gradient(90deg, rgba(227, 179, 65, 0.1) 0%, transparent 100%);
+  border-color: rgba(227, 179, 65, 0.3);
+}
+
+.budget-banner--danger {
+  background: linear-gradient(90deg, rgba(248, 81, 73, 0.1) 0%, transparent 100%);
+  border-color: rgba(248, 81, 73, 0.3);
+}
+
+.banner-details h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.banner-details p {
+  font-size: 0.8rem;
+  color: var(--color-text-secondary);
+}
+
+.forecast-price {
+  font-family: var(--font-mono);
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--color-text-primary);
+  display: block;
+  margin-top: 4px;
+}
+
+.banner-stats {
+  display: flex;
+  gap: var(--space-5);
+}
+
+.banner-stat-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+}
+
+.banner-stat-box span {
+  font-size: 0.7rem;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+}
+
+.banner-stat-box strong {
+  font-family: var(--font-mono);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+/* Layout */
+.budget-layout-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: var(--space-4);
+  align-items: start;
+}
+
+.budget-left-column {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.chart-card-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Cost Table */
+.cost-entries-card {
+  display: flex;
+  flex-direction: column;
+  max-height: 400px;
+}
+
+.entries-table-wrapper {
+  flex: 1;
+  overflow-y: auto;
+  margin-top: var(--space-3);
+}
+
+.budget-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.budget-table th, .budget-table td {
+  padding: var(--space-2) var(--space-3);
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+  font-size: 0.85rem;
+}
+
+.budget-table th {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+  position: sticky;
+  top: 0;
+  background-color: var(--color-surface);
+  z-index: 10;
+}
+
+.category-badge {
+  background-color: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+}
+
+/* Right sidebar */
+.budget-right-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.cost-form-card {
+  width: 100%;
+}
+
+.cost-form {
+  margin-top: var(--space-3);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+@media (max-width: 900px) {
+  .budget-layout-grid {
+    grid-template-columns: 1fr;
+  }
+}

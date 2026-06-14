@@ -1,0 +1,251 @@
+.equipment-view {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  width: 100%;
+}
+
+.equipment-loading, .equipment-error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 60vh;
+  gap: var(--space-4);
+  color: var(--color-text-secondary);
+}
+
+.eq-logger-card {
+  width: 100%;
+}
+
+.eq-form {
+  margin-top: var(--space-3);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.eq-form-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-3);
+}
+
+.eq-msg-banner {
+  background-color: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  color: var(--color-accent);
+  text-align: center;
+  margin-bottom: var(--space-2);
+}
+
+/* Machinery Cards Grid */
+.equipment-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
+}
+
+.equipment-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 400px;
+}
+
+.eq-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.eq-name {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.eq-id {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+}
+
+.eq-card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.eq-meters {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: var(--space-2);
+}
+
+.meter-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.meter-col span {
+  font-size: 0.7rem;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+}
+
+.meter-col strong {
+  font-size: 1.15rem;
+  color: var(--color-text-primary);
+  margin-top: 2px;
+}
+
+/* Service Progress Track */
+.service-progress-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.service-progress-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+}
+
+.service-progress-header span:first-child {
+  color: var(--color-text-secondary);
+}
+
+.service-progress-track {
+  background-color: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  height: 10px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.service-progress-fill {
+  background-color: var(--color-success);
+  height: 100%;
+  border-radius: 5px;
+  transition: width 0.5s ease;
+}
+
+.service-progress-fill--danger {
+  background-color: var(--color-danger);
+  animation: pulse-light 1.5s infinite;
+}
+
+/* Logs inside cards */
+.eq-logs-history {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.eq-logs-history > span {
+  font-size: 0.75rem;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.eq-logs-scroll-box {
+  background-color: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-2) var(--space-3);
+  max-height: 130px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.eq-log-row {
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: var(--space-1);
+  font-size: 0.78rem;
+  color: var(--color-text-secondary);
+  position: relative;
+}
+
+.eq-log-row:last-child {
+  border-bottom: none;
+}
+
+.eq-log-date {
+  font-family: var(--font-mono);
+  margin-right: var(--space-2);
+}
+
+.eq-log-hours {
+  color: var(--color-text-primary);
+  font-weight: 600;
+  margin-right: var(--space-2);
+}
+
+.eq-log-operator {
+  color: var(--color-text-muted);
+}
+
+.eq-log-notes {
+  margin-top: 2px;
+  font-size: 0.75rem;
+  color: var(--color-warning);
+}
+
+.eq-log-empty {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.eq-card-footer {
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--space-3);
+  margin-top: var(--space-3);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.eq-alerts-strip {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.eq-alert-badge {
+  font-size: 0.6rem;
+  padding: 2px 4px;
+}
+
+.eq-service-btn {
+  padding: var(--space-1) var(--space-2);
+  font-size: 0.75rem;
+}
+
+@media (max-width: 1200px) {
+  .equipment-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .eq-form-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .equipment-grid {
+    grid-template-columns: 1fr;
+  }
+  .eq-form-grid {
+    grid-template-columns: 1fr;
+  }
+}

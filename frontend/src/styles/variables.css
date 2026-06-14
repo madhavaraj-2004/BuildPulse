@@ -1,0 +1,39 @@
+:root {
+  /* Core Palette — industrial precision meets modern clarity */
+  --color-bg:           #0D1117;   /* near-black, like a site blueprint background */
+  --color-surface:      #161B22;   /* card/panel surface */
+  --color-surface-2:    #21262D;   /* nested cards, input backgrounds */
+  --color-border:       #30363D;   /* subtle borders */
+  --color-accent:       #F0A500;   /* construction amber — primary CTA, highlights */
+  --color-accent-dim:   #7D5500;   /* dimmed accent for hover states */
+  --color-danger:       #F85149;   /* overruns, violations, critical alerts */
+  --color-warning:      #E3B341;   /* delay risk, low stock warnings */
+  --color-success:      #3FB950;   /* on-track, safe, sufficient stock */
+  --color-info:         #58A6FF;   /* neutral data, links */
+  --color-text-primary: #E6EDF3;
+  --color-text-secondary:#8B949E;
+  --color-text-muted:   #484F58;
+
+  /* Typography */
+  --font-display: 'Inter', system-ui, sans-serif;   /* headers, numbers */
+  --font-mono:    'JetBrains Mono', 'Fira Code', monospace; /* metric values, IDs */
+
+  /* Spacing scale (8px base) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+
+  /* Shadows */
+  --shadow-card: 0 1px 3px rgba(0,0,0,0.4), 0 0 0 1px var(--color-border);
+  --shadow-elevated: 0 8px 24px rgba(0,0,0,0.6);
+}
